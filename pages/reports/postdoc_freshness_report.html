@@ -21,6 +21,8 @@
   .badge { display:inline-block; padding:2px 10px; border-radius:999px; font-size:.78rem; font-weight:600; }
   .badge-up-to-date { background:#dcfce7; color:#166534; }
   .badge-outdated   { background:#fee2e2; color:#991b1b; }
+  .badge-prior-only { background:#dbeafe; color:#1e40af; }
+  .blue { color:#3b82f6; }
   .badge-no-commits { background:#fef9c3; color:#854d0e; }
   .badge-inactive   { background:#e2e8f0; color:#475569; }
   .grey { color:#94a3b8; }
@@ -38,18 +40,20 @@
 <body>
 <h1>📋 Postdoc Research Update – Freshness Report</h1>
 <p class="subtitle">Repository: <strong>uscms-software-and-computing/uscms-software-and-computing.github.io</strong> &nbsp;|&nbsp; Path: <code>pages/postdocs</code> &nbsp;|&nbsp;
-  Reporting quarter: <strong>Q4 2026</strong> (Oct 01, 2026 – Dec 31, 2026) &nbsp;|&nbsp; Generated: <strong>2026-12-07 06:46 UTC</strong></p>
+  Reporting quarter: <strong>Q4 2026</strong> (Oct 01, 2026 – Dec 31, 2026) &nbsp;|&nbsp;
+  Prior quarter: <strong>Q3 2026</strong> (Jul 01, 2026 – Sep 30, 2026) &nbsp;|&nbsp; Generated: <strong>2026-12-07 21:39 UTC</strong></p>
 
 <div class="summary">
   <div class="stat"><div class="num">6</div><div class="label">Active postdocs</div></div>
   <div class="stat"><div class="num green">3</div><div class="label">Updated in Q4 2026</div></div>
-  <div class="stat"><div class="num red">3</div><div class="label">Not updated in Q4 2026</div></div>
+  <div class="stat"><div class="num blue">3</div><div class="label">Updated in Q3 2026 only</div></div>
+  <div class="stat"><div class="num red">0</div><div class="label">Not updated in Q4 2026 or Q3 2026</div></div>
   <div class="stat"><div class="num yellow">0</div><div class="label">No commits found</div></div>
   <div class="stat"><div class="num grey">15</div><div class="label">Inactive (listed below)</div></div>
 </div>
 
 <h2>Active postdocs <span class="count">6</span></h2>
-<p class="section-note">Pages with <code>active: true</code>, checked for updates in Q4 2026.</p>
+<p class="section-note">Pages with <code>active: true</code>, checked for updates in Q4 2026 and the prior quarter (Q3 2026).</p>
 <table class="active-table">
   <thead>
     <tr>
@@ -58,6 +62,7 @@
       <th>Status</th>
       <th>Last Commit</th>
       <th>Q4 2026 Commits</th>
+      <th>Q3 2026 Commits</th>
       <th>Total Commits</th>
       <th>Page</th>
       <th>Commits</th>
@@ -70,6 +75,7 @@
       <td><span class="badge badge-up-to-date">✅ Updated</span></td>
       <td>2026-11-30</td>
       <td>1</td>
+      <td>2</td>
       <td>21</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/Moanwar.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/mdarwish.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -79,6 +85,7 @@
       <td class="filename">laurenhay.md</td>
       <td><span class="badge badge-up-to-date">✅ Updated</span></td>
       <td>2026-11-04</td>
+      <td>1</td>
       <td>1</td>
       <td>4</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/laurenhay.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
@@ -90,6 +97,7 @@
       <td><span class="badge badge-up-to-date">✅ Updated</span></td>
       <td>2026-11-03</td>
       <td>3</td>
+      <td>4</td>
       <td>16</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/postdoc-matteomarchegiani.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/postdoc-matteomarchegiani.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -97,9 +105,10 @@
     <tr>
       <td>4</td>
       <td class="filename">postdoc-duongnguyen.md</td>
-      <td><span class="badge badge-outdated">❌ Not updated</span></td>
+      <td><span class="badge badge-prior-only">🔵 Updated last quarter</span></td>
       <td>2026-09-29</td>
       <td>—</td>
+      <td>3</td>
       <td>5</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/postdoc-duongnguyen.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/postdoc-duongnguyen.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -107,9 +116,10 @@
     <tr>
       <td>5</td>
       <td class="filename">mproffitt.md</td>
-      <td><span class="badge badge-outdated">❌ Not updated</span></td>
+      <td><span class="badge badge-prior-only">🔵 Updated last quarter</span></td>
       <td>2026-09-11</td>
       <td>—</td>
+      <td>1</td>
       <td>2</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/mproffitt.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/mproffitt.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -117,9 +127,10 @@
     <tr>
       <td>6</td>
       <td class="filename">mdalfonso.md</td>
-      <td><span class="badge badge-outdated">❌ Not updated</span></td>
+      <td><span class="badge badge-prior-only">🔵 Updated last quarter</span></td>
       <td>2026-07-15</td>
       <td>—</td>
+      <td>1</td>
       <td>1</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/dalfonso.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/mdalfonso.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -137,6 +148,7 @@
       <th>Status</th>
       <th>Last Commit</th>
       <th>Q4 2026 Commits</th>
+      <th>Q3 2026 Commits</th>
       <th>Total Commits</th>
       <th>Page</th>
       <th>Commits</th>
@@ -149,6 +161,7 @@
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2026-07-01</td>
       <td>—</td>
+      <td>1</td>
       <td>9</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/y19y19.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/y19y19.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -158,6 +171,7 @@
       <td class="filename">jinzhou.md</td>
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2026-02-22</td>
+      <td>—</td>
       <td>—</td>
       <td>13</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/jinzhou.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
@@ -169,6 +183,7 @@
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2026-01-21</td>
       <td>—</td>
+      <td>—</td>
       <td>11</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/jgaglione.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/jgaglione.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -178,6 +193,7 @@
       <td class="filename">kmohrman.md</td>
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2026-01-21</td>
+      <td>—</td>
       <td>—</td>
       <td>19</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/kmohrman.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
@@ -189,6 +205,7 @@
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2026-01-21</td>
       <td>—</td>
+      <td>—</td>
       <td>10</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/postdoc-carlosericecid.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/postdoc-carlosericecid.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -198,6 +215,7 @@
       <td class="filename">NJManganelli.md</td>
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2025-05-02</td>
+      <td>—</td>
       <td>—</td>
       <td>3</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/postdoc-nickmanganelli.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
@@ -209,6 +227,7 @@
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2025-05-02</td>
       <td>—</td>
+      <td>—</td>
       <td>7</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/nsmith-.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/nsmith-.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -218,6 +237,7 @@
       <td class="filename">ozamram.md</td>
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2025-05-02</td>
+      <td>—</td>
       <td>—</td>
       <td>8</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/ozamram.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
@@ -229,6 +249,7 @@
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2025-05-02</td>
       <td>—</td>
+      <td>—</td>
       <td>3</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/postdoc-ruchichudasama.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/postdoc-ruchichudasama.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -238,6 +259,7 @@
       <td class="filename">postdoc-marksaunders.md</td>
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2023-08-01</td>
+      <td>—</td>
       <td>—</td>
       <td>5</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/postdoc-marksaunders.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
@@ -249,6 +271,7 @@
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2023-08-01</td>
       <td>—</td>
+      <td>—</td>
       <td>3</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/postdoc-patrickmccormack.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/postdoc-patrickmccormack.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -258,6 +281,7 @@
       <td class="filename">postdoc-savannahthais.md</td>
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2022-08-12</td>
+      <td>—</td>
       <td>—</td>
       <td>6</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/postdoc-savannahthais.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
@@ -269,6 +293,7 @@
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2022-08-12</td>
       <td>—</td>
+      <td>—</td>
       <td>4</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/janFSchulte.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/janFSchulte.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -279,6 +304,7 @@
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2022-08-12</td>
       <td>—</td>
+      <td>—</td>
       <td>6</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/postdoc-matteocremonesi.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
       <td><a class="gh-link" href="https://github.com/uscms-software-and-computing/uscms-software-and-computing.github.io/commits/master/pages/postdocs/postdoc-matteocremonesi.md" target="_blank" rel="noopener noreferrer">commits ↗</a></td>
@@ -288,6 +314,7 @@
       <td class="filename">postdoc-davidedicroce.md</td>
       <td><span class="badge badge-inactive">⏸ Inactive</span></td>
       <td>2022-08-12</td>
+      <td>—</td>
       <td>—</td>
       <td>4</td>
       <td><a class="gh-link" href="https://uscms-software-and-computing.github.io/postdocs/postdoc-davidedicroce.html" target="_blank" rel="noopener noreferrer">page ↗</a></td>
