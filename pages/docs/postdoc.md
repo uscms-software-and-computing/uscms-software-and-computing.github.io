@@ -5,7 +5,7 @@ title: Information to add or update postdoc page
 pagetype: doc
 ---
 
-### Adding a New Fellow Page
+### Adding a New Research Initiative Page
 
 #### US CMS S&C website
 You should submit a pull request with the photo, a markdown file with the summary information above, and your proposal to this repo:
@@ -34,8 +34,6 @@ e-mail: <Your email>
 project_title: <Project title>
 project_goal: >
     Short descrition of your project, 1-2 sentences
-mentors:
-  - <Mentor Name - (<Mentor Institution>)>
 
 proposal: /assets/pdfs/<First name>-<Last name>.pdf
 presentations:
