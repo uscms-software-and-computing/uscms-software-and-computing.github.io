@@ -36,6 +36,7 @@ current_status: >
             *   the retrieval interface doesn't matter
             *   the model matters
             *   multi-round search and live tools matter
+    
     <br>
     <b>2026 Q3</b>
     <br>
