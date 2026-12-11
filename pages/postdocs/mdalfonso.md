@@ -16,14 +16,13 @@ project_title: Intelligent assistant for U.S. CMS Operation using Large Language
 project_goal: >
   The effort focuses on extending Archi, our LLM-RAG–based framework, and deploying a number of applications based on Archi, to strengthen daily operations and automated diagnostics across CMS computing services. The project aims to further expand Archi into a robust, production-ready, agentic framework capable of assisting Tier-0 operations, data and MC production, and distributed data management workflows. The long-term vision is an intelligent operational companion that can accurately retrieve CMS-specific knowledge, reason about system states, summarize and classify issues, propose solutions, and eventually act autonomously through agentic tools.
 proposal: /assets/pdfs/dalfonso_USCMS_March2026.pdf
-
 mentors:
   - Christoph Paus (MIT)
-
 current_status: >
     <br>
     <b>2026 Q4</b>
     <br>
+    
     *   Workshop co-organized at CERN (19–23 October 2026)
         *   https://indico.cern.ch/event/1716863/timetable/
     *   Paper draft in preparation:
@@ -40,11 +39,11 @@ current_status: >
     <br>
     <b>2026 Q3</b>
     <br>
+    
     *   What has been done:
         *   The work has focused on the SubMIT Analysis Facility as a relatively self-contained environment. Archi became an administrator assistant that suggests actions for diagnosing and addressing problems.
         *   Established a knowledge graph from static documentation, such as user and administrator guides and scripts.
         *   Ran basic benchmarking of answers to 16 recurring questions (later extended to 27 questions) using a local Qwen3-8B model on a V100 GPU (later extended to OpenAI models).
-
 
 presentations:
   - title: "Report week 40"
