@@ -53,33 +53,22 @@ presentations:
     date: "29-sept"
     url: https://indico.cern.ch/event/1735706/#6-submit-support
     meeting: Archi General Meeting
-
-presentations:
   - title: "Report week 41"
     date: "6-oct"
     url: https://indico.cern.ch/event/1738948/#6-submit-support
     meeting: Archi General Meeting
-
-presentations:
   - title: "Report week 42"
     date: "13-oct"
     url: https://indico.cern.ch/event/1741709/
     meeting: Archi General Meeting
-
-presentations:
   - title: "Report week 45"
     date: "3-nov"
     url: https://indico.cern.ch/event/1749409/
     meeting: Archi General Meeting
-
-
-presentations:
   - title: "Report week 47"
     date: "10-nov"
     url: https://indico.cern.ch/event/1752302
     meeting: Archi General Meeting
-
-presentations:
   - title: "Overview of Archi paper: "Evaluating AI Assistants for Scientific Computing with Archi""
     date: "1-dec"
     url: https://indico.mit.edu/event/2412/
