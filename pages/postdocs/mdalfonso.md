@@ -44,7 +44,6 @@ current_status: >
         *   The work has focused on the SubMIT Analysis Facility as a relatively self-contained environment. Archi became an administrator assistant that suggests actions for diagnosing and addressing problems.
         *   Established a knowledge graph from static documentation, such as user and administrator guides and scripts.
         *   Ran basic benchmarking of answers to 16 recurring questions (later extended to 27 questions) using a local Qwen3-8B model on a V100 GPU (later extended to OpenAI models).
-
 presentations:
   - title: "Report week 40"
     date: 2026-09-29
