@@ -33,6 +33,11 @@ project_goal: >
 proposal: /assets/pdfs/Matteo-Marchegiani_proposal_2026.pdf
 
 presentations:
+  - title: Overlapping shower reconstruction with MaskFormers in TICL
+    date: December 17, 2026
+    url: https://indico.cern.ch/event/1639422/contributions/7418885/attachments/3403298/6117669/26.12.17_TICL_Overlapping_shower_reco_with_maskformers.pdf
+    meeting: TICL Reconstruction Working Meeting
+    meetingurl: https://indico.cern.ch/event/1639422/
   - title: Study of overlapping showers in HGCAL
     date: November 3, 2026
     url: https://indico.cern.ch/event/1747570/contributions/7345521/attachments/3374536/6057818/overlapping_shower_study.pdf
